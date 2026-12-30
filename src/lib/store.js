@@ -1,7 +1,7 @@
 // Penyimpanan per depo × tim × slot + login per tim.
 // Cloud (Vercel Function + Blob) kalau backend ada; kalau tidak (dev lokal) pakai IndexedDB browser tanpa password.
 export const DEPOTS = [
-  { id: 'kebayoran', label: 'Depo Sumatera Utara', short: 'Sumatera Utara' },
+  { id: 'kebayoran', label: 'Depo Padang Sidempuan', short: 'Padang Sidempuan' },
   { id: 'kapuk', label: 'Depo Sibuhuan', short: 'Sibuhuan' },
 ];
 export const TEAMS = [
