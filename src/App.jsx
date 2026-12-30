@@ -171,7 +171,7 @@ export default function App() {
       {bgEl}
       <header className="top">
         <div className="logo">
-          <i>{depot === 'kapuk' ? 'K' : 'KB'}</i>
+          <i>{depot === 'kapuk' ? 'S' : 'SU'}</i>
           <div><b>Sales Monitor</b><small>{depotLabel(depot)} · Tim {teamLabel(team)}{data?.meta.period ? ' · ' + data.meta.period.label : ''}</small></div>
         </div>
         {data && (data.warnings || []).filter((w) => !/^Info/.test(w)).length > 0 && <button className="btn sm" onClick={() => setWarnOpen(true)} title="Peringatan dari file yang diupload">⚠ {(data.warnings || []).filter((w) => !/^Info/.test(w)).length} peringatan</button>}
