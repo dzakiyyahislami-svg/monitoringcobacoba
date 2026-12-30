@@ -15,9 +15,9 @@ export function DepotPick({ onPick }) {
       <div className="depots">
         {DEPOTS.map((d) => (
           <button key={d.id} className={'depot ' + d.id} onClick={() => onPick(d.id)}>
-            <span className="disc">{d.id === 'kapuk' ? 'K' : 'KB'}</span>
+            <span className="disc">{d.id === 'kapuk' ? 'S' : 'SU'}</span>
             <b>{d.short}</b>
-            <small>{d.id === 'kapuk' ? 'Depo Kapuk' : 'SP Kebayoran'}</small>
+            <small>{d.label}</small>
           </button>
         ))}
       </div>
